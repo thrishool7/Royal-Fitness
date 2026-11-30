@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership Payment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="payment-box">
+
+    <h1>Membership Payment</h1>
+
+    <h3 id="planName"></h3>
+
+    <h2 id="amount"></h2>
+
+    <img src="qr.png" width="300" alt="UPI QR Code">
+
+    <p>Scan this QR Code using any UPI app</p>
+
+    <hr>
+
+    <h3>Upload Payment Screenshot</h3>
+
+    <input type="file" id="paymentImage">
+
+    <br><br>
+
+    <button id="submitPayment">
+        Submit Payment
+    </button>
+
+</div>
+
+<script src="payment.js"></script>
+
+</body>
+</html>
