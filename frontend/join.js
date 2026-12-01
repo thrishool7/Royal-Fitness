@@ -37,7 +37,7 @@ form.addEventListener("submit", async function (event) {
 
     try {
 
-        const response = await fetch("http://127.0.0.1:8000/member", {
+        const response = await fetch("https://royal-fitness-backend.onrender.com/member", {
 
             method: "POST",
 
