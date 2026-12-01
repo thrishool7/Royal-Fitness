@@ -33,7 +33,7 @@ document.getElementById("submitPayment").addEventListener("click", async functio
 
     try {
 
-        const response = await fetch("http://127.0.0.1:8000/upload-payment", {
+        const response = await fetch("https://royal-fitness-backend.onrender.com/upload-payment", {
             method: "POST",
             body: formData
         });
