@@ -1,6 +1,9 @@
+
+const API_URL = "https://royal-fitness-backend.onrender.com";
+
 async function loadMembers() {
 
-    const response = await fetch("http://127.0.0.1:8000/members");
+    const response = await fetch(`${API_URL}/members`);
 
     const members = await response.json();
 
@@ -20,7 +23,7 @@ async function loadMembers() {
                 <td>
                     ${
                         member.payment_image
-                        ? `<a href="http://127.0.0.1:8000/uploads/${member.payment_image}" target="_blank">View</a>`
+                        ? `<a href="${API_URL}/uploads/${member.payment_image}" target="_blank">View</a>`
                         : "No Screenshot"
                     }
                 </td>
@@ -39,7 +42,7 @@ async function loadMembers() {
 async function approve(memberId) {
 
     const response = await fetch(
-        `http://127.0.0.1:8000/approve-payment/${memberId}`,
+        `${API_URL}/approve-payment/${memberId}`,
         {
             method: "PUT"
         }
