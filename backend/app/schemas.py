@@ -14,3 +14,4 @@ class MemberResponse(MemberCreate):
 
     class Config:
         from_attributes = True
+

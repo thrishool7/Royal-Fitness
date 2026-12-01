@@ -17,3 +17,4 @@ class Member(Base):
     payment_status = Column(String, default="Pending")
 
     payment_image = Column(String, nullable=True)
+    

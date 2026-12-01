@@ -11,6 +11,7 @@ window.onscroll = () => {
     navbar.classList.remove('active');
 }
 
+
 // Typing Text Code
 
 const typed = new Typed('.multiple-text', {

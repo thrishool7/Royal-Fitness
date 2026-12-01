@@ -11,6 +11,7 @@ document.getElementById("plan").value = selectedPlan || "";
 // Form Submit
 // ----------------------------
 
+
 const form = document.getElementById("joinForm");
 
 form.addEventListener("submit", async function (event) {

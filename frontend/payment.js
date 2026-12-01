@@ -11,6 +11,7 @@ const prices = {
     Premium: 2999
 };
 
+
 // Show plan and amount
 document.getElementById("planName").innerHTML = "Selected Plan: " + plan;
 document.getElementById("amount").innerHTML = "Amount: ₹" + prices[plan];
